@@ -1,0 +1,30 @@
+# Build artifacts
+bin/
+*.o
+*.a
+*.so
+*.dll
+*.exe
+nimcache/
+htmldocs/
+profile_results.txt
+
+*.nimble_link
+
+# Dependencies
+deps/
+nimbledeps/
+nimblecache/
+nimble.paths/
+
+.env
+.venv/
+
+# Custom
+.vscode/
+.zed/
+.kilocodeignore
+.kilo/
+owlkettle_docs/
+owlkettle_examples/
+todo.md
